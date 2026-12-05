@@ -16,3 +16,20 @@ def append_expense(expense: dict, path: Path = DATA_FILE) -> None:
     expenses = load_expenses(path)
     expenses.append(expense)
     save_expenses(expenses, path)
+
+def delete_expense(index: int, path: Path = DATA_FILE) -> bool:
+    expenses = load_expenses(path)
+    if 0 <= index < len(expenses):
+        expenses.pop(index)
+        save_expenses(expenses, path)
+        return True
+    return False
+
+# НОВАЯ ФУНКЦИЯ: Обновление записи по индексу
+def update_record(index: int, updated_record: dict, path: Path = DATA_FILE) -> bool:
+    records = load_expenses(path)
+    if 0 <= index < len(records):
+        records[index] = updated_record
+        save_expenses(records, path)
+        return True
+    return False

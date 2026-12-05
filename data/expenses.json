@@ -16,5 +16,41 @@
     "category": "Транспорт",
     "date": "2026-12-02",
     "description": "Такси"
+  },
+  {
+    "amount": 500.0,
+    "category": "Еда",
+    "date": "2026-12-01",
+    "description": "Обед"
+  },
+  {
+    "amount": 500.0,
+    "category": "еда",
+    "date": "2026-10-10",
+    "description": ""
+  },
+  {
+    "amount": 1000000.0,
+    "category": "покупка гемов в бравл старс",
+    "date": "2026-12-05",
+    "description": ""
+  },
+  {
+    "amount": 3000.0,
+    "category": "покупка гемов в бравл старсе",
+    "date": "2026-12-20",
+    "description": ""
+  },
+  {
+    "amount": 500.0,
+    "category": "порно",
+    "date": "2026-10-10",
+    "description": ""
+  },
+  {
+    "amount": 21.0,
+    "category": "покупка гемов в бравл старс",
+    "date": "2026-12-20",
+    "description": ""
   }
 ]

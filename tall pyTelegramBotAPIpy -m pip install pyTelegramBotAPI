@@ -1,0 +1,19 @@
+* [33me30d6b5[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Update README for runnable MVP
+* [33m1575d8c[m Add integration check and prompt
+* [33me5548d5[m[33m ([m[1;33mtag: [m[1;33mv0.1-mvp[m[33m)[m Implement vertical MVP with stats and storage
+* [33ma6ee2f7[m Add simple function contracts to docs
+[31m|[m * [33m74c5bd0[m[33m ([m[1;32mfeature/mvp-vertical-mvp[m[33m)[m Add MVP scenario documentation
+[31m|[m * [33m49c4160[m Fix README location to project root
+[31m|[m[31m/[m  
+*   [33m48bc184[m Merge pull request #1 from daniil671488/feature/add-expense
+[33m|[m[34m\[m  
+[33m|[m * [33mf32185d[m[33m ([m[1;31morigin/feature/add-expense[m[33m, [m[1;32mfeature/add-expense[m[33m)[m Implement add_expense function with validation
+[33m|[m[33m/[m  
+[33m|[m * [33mfd41ecd[m[33m ([m[1;31morigin/feature/add_expance[m[33m)[m Create test_logic.py
+[33m|[m * [33m6e9c40b[m Create logic.py
+[33m|[m[33m/[m  
+* [33mc932a54[m Create functions.md
+* [33m4a4b476[m Create architecture.md
+* [33mab7669f[m Create requirements.md
+* [33m6f84e08[m  README.md
+* [33m6b6bebf[m Initial commit
