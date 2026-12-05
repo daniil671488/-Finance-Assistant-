@@ -1,0 +1,20 @@
+[
+  {
+    "amount": 500.0,
+    "category": "Еда",
+    "date": "2026-12-01",
+    "description": "Обед"
+  },
+  {
+    "amount": 500.0,
+    "category": "Еда",
+    "date": "2026-12-01",
+    "description": "Обед"
+  },
+  {
+    "amount": 1500.0,
+    "category": "Транспорт",
+    "date": "2026-12-02",
+    "description": "Такси"
+  }
+]
