@@ -1,0 +1,64 @@
+[
+  {
+    "amount": 1900.0,
+    "category": "транспорт",
+    "date": "2026-12-20",
+    "description": ""
+  },
+  {
+    "amount": 1000.0,
+    "category": "порно",
+    "date": "2026-12-20",
+    "description": ""
+  },
+  {
+    "amount": 12300.0,
+    "category": "порно",
+    "date": "2026-12-20",
+    "description": ""
+  },
+  {
+    "amount": 1239.0,
+    "category": "порно",
+    "date": "2026-12-01",
+    "description": ""
+  },
+  {
+    "amount": 1000.0,
+    "category": "еда",
+    "date": "2026-12-21",
+    "description": ""
+  },
+  {
+    "amount": 29381.0,
+    "category": "еда",
+    "date": "2026-07-14",
+    "description": ""
+  },
+  {
+    "amount": 21903801.0,
+    "category": "еда",
+    "date": "2025-01-12",
+    "description": ""
+  },
+  {
+    "amount": 1000.0,
+    "category": "еда",
+    "date": "2024-12-10",
+    "description": ""
+  },
+  {
+    "amount": 3123.0,
+    "category": "123",
+    "date": "2026-12-12",
+    "description": "",
+    "type": "expense"
+  },
+  {
+    "amount": 120000.0,
+    "category": "зарплата",
+    "date": "2026-12-12",
+    "description": "",
+    "type": "income"
+  }
+]

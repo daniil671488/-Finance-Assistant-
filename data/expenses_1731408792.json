@@ -1,0 +1,49 @@
+[
+  {
+    "amount": 1223.0,
+    "category": "еда",
+    "date": "2027-12-01",
+    "description": ""
+  },
+  {
+    "amount": 500.0,
+    "category": "еда",
+    "date": "2026-12-01",
+    "description": ""
+  },
+  {
+    "amount": 500.0,
+    "category": "еда",
+    "date": "3030-10-10",
+    "description": "",
+    "type": "expense"
+  },
+  {
+    "amount": 500.0,
+    "category": "4",
+    "date": "2023-01-01",
+    "description": "",
+    "type": "income"
+  },
+  {
+    "amount": 500.0,
+    "category": "зарплата",
+    "date": "2024-01-01",
+    "description": "",
+    "type": "income"
+  },
+  {
+    "amount": 500.0,
+    "category": "еда",
+    "date": "2024-01-01",
+    "description": "",
+    "type": "expense"
+  },
+  {
+    "amount": 500.0,
+    "category": "Доход",
+    "date": "2026-01-01",
+    "description": "",
+    "type": "income"
+  }
+]
