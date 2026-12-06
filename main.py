@@ -48,3 +48,8 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+from bot import bot
+
+if __name__ == "__main__":
+    print("Запуск Финансового помощника...")
+    bot.polling(none_stop=True)
